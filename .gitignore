@@ -1,0 +1,41 @@
+# Ignore dataset files (original and processed)
+*.off
+*.obj
+*.imp.npy
+*.npy
+
+# Ignore images and visualisation outputs
+*.png
+*.jpg
+*.jpeg
+
+# Ignore the external neural-mesh-simplification folder (cloned repo)
+neural-mesh-simplification/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore virtual environment
+venv/
+env/
+.venv/
+
+# Ignore IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Ignore temporary output meshes
+data/simplified/
+src/output/
+*.obj
+
+# Ignore logs and CSV results (optional – keep if you want to share results)
+# *.csv
+# *.log
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
